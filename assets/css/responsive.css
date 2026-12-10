@@ -1,0 +1,122 @@
+/* ==========================================================================
+   [COMPANY NAME] - Responsive & Mobile-First Overrides
+   ========================================================================== */
+
+@media (max-width: 1199.98px) {
+  .nav-menu {
+    gap: 1.15rem;
+  }
+  .client-logos-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (max-width: 991.98px) {
+  .mobile-toggle {
+    display: inline-flex;
+  }
+
+  .nav-collapse {
+    position: fixed;
+    top: 72px;
+    left: 0;
+    right: 0;
+    background: #ffffff;
+    border-bottom: 1px solid var(--border-light);
+    box-shadow: var(--shadow-lg);
+    padding: 1.5rem;
+    max-height: calc(100vh - 72px);
+    overflow-y: auto;
+    display: none;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 1.25rem;
+  }
+
+  .nav-collapse.open {
+    display: flex;
+  }
+
+  .nav-menu {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0.25rem;
+  }
+
+  .nav-link-item {
+    color: var(--text-dark) !important;
+    padding: 0.7rem 0.5rem;
+    justify-content: space-between;
+    border-bottom: 1px solid var(--bg-offwhite);
+  }
+
+  .dropdown-panel {
+    position: static;
+    opacity: 1;
+    visibility: visible;
+    transform: none;
+    box-shadow: none;
+    border: none;
+    background: var(--bg-offwhite);
+    border-radius: var(--radius-sm);
+    padding: 0.4rem 0;
+    margin-top: 0.25rem;
+    display: none;
+  }
+
+  .nav-item-dropdown.open .dropdown-panel {
+    display: block;
+  }
+
+  .process-timeline {
+    grid-template-columns: 1fr;
+    gap: 1.25rem;
+  }
+
+  .process-timeline::before {
+    top: 0;
+    bottom: 0;
+    left: 28px;
+    right: auto;
+    width: 2px;
+    height: 100%;
+  }
+
+  .process-step {
+    text-align: left;
+    padding-left: 4.75rem;
+  }
+
+  .step-number {
+    position: absolute;
+    left: 0.75rem;
+    top: 1.25rem;
+    width: 44px;
+    height: 44px;
+    font-size: 0.95rem;
+    margin: 0;
+  }
+
+  .work-strip-track {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 575.98px) {
+  .client-logos-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .work-strip-track {
+    grid-template-columns: 1fr;
+  }
+
+  .hero-section {
+    min-height: 82vh;
+    padding: 7.5rem 0 4rem;
+  }
+
+  .btn-brand, .btn-outline-light, .btn-primary-dark, .btn-outline-dark {
+    width: 100%;
+  }
+}
